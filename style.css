@@ -1,0 +1,41 @@
+body {
+  background: #eef2ff;
+  font-family: Arial, sans-serif;
+  padding: 40px 15px;
+}
+
+.planner-card {
+  max-width: 650px;
+  margin: auto;
+  border: none;
+  border-radius: 16px;
+}
+
+h2 {
+  color: #1e3a8a;
+  font-weight: bold;
+}
+
+#taskList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+
+.task-text {
+  flex: 1;
+  cursor: pointer;
+  word-break: break-word;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.edit-input {
+  flex: 1;
+}
